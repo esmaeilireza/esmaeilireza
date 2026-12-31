@@ -84,21 +84,49 @@ Currently I am working on:
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <!-- Only relevant skills based on your resume -->
-  <img src="https://skillicons.dev/icons?i=python,typescript,js,html,css,react,nextjs,tailwind,docker,git,github,linux,bash,powershell,vscode,pycharm,arduino,raspberrypi,sqlite,postgres,fastapi,flask,nodejs,opencv,pytorch,tensorflow,pandas,numpy,matplotlib,streamlit,qwen,ollama,yolo,mediapipe,snap7,modbus,plc,scada,hmi,bms,iot,iiot,automation,control,electrical,electronics,c,cpp" alt="Tech Stack" />
+
+<!-- Row 1: Programming Languages & Core Tools -->
+<img src="https://skillicons.dev/icons?i=python,typescript,cpp,arduino,rust,go,bash,powershell&perline=8" alt="Languages" /><br/>
+
+<!-- Row 2: Web Frameworks & Frontend -->
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flask,fastapi,nodejs,vue,svelte&perline=8" alt="Web" /><br/>
+
+<!-- Row 3: Data Science, AI & ML -->
+<img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,pytorch,tensorflow,opencv,postgres,sqlite,mongodb,redis&perline=10" alt="Data & AI" /><br/>
+
+<!-- Row 4: Industrial Automation & IoT (Using Devicon/Simple Icons for specific hardware/protocols) -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 10px;">
+  
+  <!-- PLC / Siemens S7 -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/siemens/siemens-original.svg" height="40" alt="Siemens PLC logo"/>
+  
+  <!-- Modbus Protocol -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Modbus_logo.png/120px-Modbus_logo.png" height="40" alt="Modbus Logo"/>
+  
+  <!-- SCADA / HMI -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="Docker Containerization"/> 
+  <!-- Note: There is no universal SCADA icon, so we use Docker/Kubernetes to represent deployment/orchestration in IIoT contexts, or simply text below -->
+  
+  <!-- BMS / Building Management -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux OS"/>
+  
+  <!-- Electronics / Circuits -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="Raspberry Pi Hardware"/>
+  
 </div>
 
-### 🏭 Industrial & Automation
-`Siemens S7 PLC` · `Snap7` · `Modbus TCP` · `BMS` · `HMI/SCADA` · `Sensors & Actuators` · `Electrical Panels` · `Arduino`
+<br/>
 
-### 📊 Data & Backend
-`Python` · `SQL` · `FastAPI` · `Power BI` · `Pandas` · `NumPy` · `Data Pipelines` · `Fault Analysis`
+### Detailed Breakdown
 
-### 🧠 AI & Vision
-`YOLO (v8/v11)` · `OpenCV` · `MediaPipe` · `Qwen2.5-Coder` · `Ollama` · `Local LLMs` · `Prompt Engineering`
+| Category | Technologies |
+| :--- | :--- |
+| 🏭 **Industrial & Automation** | `Siemens S7 PLC` · `Snap7` · `Modbus TCP` · `BMS` · `HMI/SCADA` · `Sensors & Actuators` · `Electrical Panels` · `Arduino` |
+| 📊 **Data & Backend** | `Python` · `SQL` · `FastAPI` · `Power BI` · `Pandas` · `NumPy` · `Data Pipelines` · `Fault Analysis` |
+| 🧠 **AI & Vision** | `YOLO (v8/v11)` · `OpenCV` · `MediaPipe` · `Qwen2.5-Coder` · `Ollama` · `Local LLMs` · `Prompt Engineering` |
+| 🖥️ **Frontend & DevOps** | `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PySide6 / Qt` · `Git` · `GitHub Actions` · `Docker` · `VS Code` |
 
-### 🖥️ Frontend & Tools
-`TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PySide6 / Qt` · `Git` · `GitHub Actions` · `Docker` · `VS Code`
+</div>
 
 <br/>
 
