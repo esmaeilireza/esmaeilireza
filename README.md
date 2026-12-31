@@ -80,6 +80,7 @@ Currently I am working on:
 | [snap7](https://github.com/esmaeilireza/snap7) | Fork / Ecosystem | Pascal | Communication suite for interfacing natively with Siemens S7 PLCs. |
 
 ---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -98,7 +99,7 @@ Currently I am working on:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -112,13 +113,13 @@ Currently I am working on:
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO_v8%2Fv11-111F68?style=for-the-badge)
-![Local LLMs](https://img.shields.io/badge/Local_LLMs_(Qwen)-6A1B9A?style=for-the-badge)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs_Qwen-6A1B9A?style=for-the-badge)
 
 **Frontend, Desktop & DevOps**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![PySide6 / Qt](https://img.shields.io/badge/PySide6_%2F_Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -137,11 +138,10 @@ Currently I am working on:
 | 🧠 **AI & Vision** | `YOLO (v8/v11)` · `OpenCV` · `MediaPipe` · `Qwen2.5-Coder` · `Ollama` · `Local LLMs` · `Prompt Engineering` |
 | 🖥️ **Frontend & DevOps** | `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PySide6 / Qt` · `Git` · `GitHub Actions` · `Docker` · `VS Code` |
 
-</div>
-
 <br/>
 
-<!-- Manual Stats List (Always works) -->
+<div align="center">
+
 <table>
   <tr>
     <td><b>🔥 Current Streak</b></td>
@@ -165,17 +165,18 @@ Currently I am working on:
 
 ```mermaid
 flowchart LR
-    A[🏭 Field Layer<br/>Siemens S7 / Sensors / BMS] -->|Modbus TCP / Snap7| B[📡 Acquisition & Control<br/>Python / PySide6 / FastAPI]
-    B --> C[📊 Data Operations<br/>SQL / Pandas / Power BI]
-    B --> D[🧠 AI Diagnostics<br/>YOLO Vision / Local LLM]
-    C & D --> E[🛡️ Quality & Observability<br/>RepoScope / SCADA Dashboards]
+    A["🏭 Field Layer<br/>Siemens S7 / Sensors / BMS"] -->|Modbus TCP / Snap7| B["📡 Acquisition & Control<br/>Python / PySide6 / FastAPI"]
+    B --> C["📊 Data Operations<br/>SQL / Pandas / Power BI"]
+    B --> D["🧠 AI Diagnostics<br/>YOLO Vision / Local LLM"]
+    C & D --> E["🛡️ Quality & Observability<br/>RepoScope / SCADA Dashboards"]
+```
 
 ---
 
 ## 🔭 Currently Exploring
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops" alt="Exploring" />
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops)" alt="Exploring" />
 </div>
 
 ---
