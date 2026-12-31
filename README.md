@@ -80,39 +80,50 @@ Currently I am working on:
 | [snap7](https://github.com/esmaeilireza/snap7) | Fork / Ecosystem | Pascal | Communication suite for interfacing natively with Siemens S7 PLCs. |
 
 ---
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<!-- Row 1: Programming Languages & Core Tools -->
-<img src="https://skillicons.dev/icons?i=python,typescript,cpp,arduino,rust,go,bash,powershell&perline=8" alt="Languages" /><br/>
+**Industrial Automation & IIoT**
 
-<!-- Row 2: Web Frameworks & Frontend -->
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flask,fastapi,nodejs,vue,svelte&perline=8" alt="Web" /><br/>
+![Siemens S7 PLC](https://img.shields.io/badge/Siemens_S7_PLC-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-1B5E20?style=for-the-badge)
+![Snap7](https://img.shields.io/badge/Snap7-263238?style=for-the-badge)
+![SCADA / HMI](https://img.shields.io/badge/SCADA_%2F_HMI-0D47A1?style=for-the-badge)
+![BMS](https://img.shields.io/badge/BMS-37474F?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-<!-- Row 3: Data Science, AI & ML -->
-<img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,pytorch,tensorflow,opencv,postgres,sqlite,mongodb,redis&perline=10" alt="Data & AI" /><br/>
+**Languages & Backend**
 
-<!-- Row 4: Industrial Automation & IoT (Using Devicon/Simple Icons for specific hardware/protocols) -->
-<div style="display: flex; justify-content: center; gap: 15px; margin-top: 10px;">
-  
-  <!-- PLC / Siemens S7 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/siemens/siemens-original.svg" height="40" alt="Siemens PLC logo"/>
-  
-  <!-- Modbus Protocol -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Modbus_logo.png/120px-Modbus_logo.png" height="40" alt="Modbus Logo"/>
-  
-  <!-- SCADA / HMI -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="Docker Containerization"/> 
-  <!-- Note: There is no universal SCADA icon, so we use Docker/Kubernetes to represent deployment/orchestration in IIoT contexts, or simply text below -->
-  
-  <!-- BMS / Building Management -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux OS"/>
-  
-  <!-- Electronics / Circuits -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="Raspberry Pi Hardware"/>
-  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Data, AI & Vision**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO_v8%2Fv11-111F68?style=for-the-badge)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs_(Qwen)-6A1B9A?style=for-the-badge)
+
+**Frontend, Desktop & DevOps**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![PySide6 / Qt](https://img.shields.io/badge/PySide6_%2F_Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 </div>
 
 <br/>
@@ -150,19 +161,14 @@ Currently I am working on:
 
 ---
 
-## 🐍 Contribution Snake
+## ⚙️ How I Bridge OT & DataOps
 
-<div align="center">
-  <!-- This link will work ONLY after the Action runs successfully -->
-  <img src="https://raw.githubusercontent.com/esmaeilireza/esmaeilireza/gh-pages/dist/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-</div>
-
-> ⚠️ **If the snake above is broken:**
-> 1. Go to **[Actions Tab](https://github.com/esmaeilireza/esmaeilireza/actions)**.
-> 2. Click **"Generate Snake"** on the left.
-> 3. Click **"Run workflow"** button on the right.
-> 4. Wait for the green checkmark ✅.
-> 5. Refresh this page.
+```mermaid
+flowchart LR
+    A[🏭 Field Layer<br/>Siemens S7 / Sensors / BMS] -->|Modbus TCP / Snap7| B[📡 Acquisition & Control<br/>Python / PySide6 / FastAPI]
+    B --> C[📊 Data Operations<br/>SQL / Pandas / Power BI]
+    B --> D[🧠 AI Diagnostics<br/>YOLO Vision / Local LLM]
+    C & D --> E[🛡️ Quality & Observability<br/>RepoScope / SCADA Dashboards]
 
 ---
 
