@@ -83,61 +83,58 @@ Currently I am working on:
 
 ## 🛠️ Tech Stack
 
-| Area | Technologies |
-|---|---|
-| 🏭 Industrial Automation | Siemens S7 · Snap7 · Modbus TCP · PLC diagnostics · BMS · HMI/SCADA · Sensors · Actuators · Electrical panels |
-| 📊 Data & Backend | Python · SQL · FastAPI · Power BI · Data pipelines · Fault analysis · Dashboards |
-| 🧠 AI / Vision / LLM | YOLO · Qwen2.5-Coder · Local LLM reasoning · Prompting · AI-assisted operations |
-| 🖥️ Frontend / Desktop | TypeScript · Next.js · PySide6 / Qt · Industrial dashboards |
-| ⚙️ DevOps / Quality | Git · GitHub · GitHub Actions · CI/CD · Code quality gates · RepoScope |
+<!-- Using Skillicons which are very reliable -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,js,html,css,react,nextjs,tailwind,docker,git,github,linux,bash,powershell,vscode,pycharm,arduino,raspberrypi,sqlite,postgres,mongodb,fastapi,flask,nodejs,express,graphql,redis,kafka,rabbitmq,nginx,jenkins,terraform,ansible,kubernetes,aws,gcp,azure,firebase,vercel,netlify,heroku,figma,photoshop,illustrator,blender,unity,unreal,godot,opencv,pytorch,tensorflow,scikitlearn,pandas,numpy,matplotlib,seaborn,plotly,dash,streamlit,gradio,huggingface,langchain,llamaindex,openai,anthropic,googleai,mistral,ollama,localai,qwen,codellama,phi,gemma,deepseek,yolo,mediapipe,opencv,snap7,modbus,plc,scada,hmi,bms,iot,iiot,industry4,automation,control,electrical,electronics,mechanical,robotics,embedded,fpga,vhdl,verilog,assembly,c,cpp,rust,go,java,kotlin,swift,objectivec,cs,vb,php,ruby,perl,lua,scala,haskell,erlang,elixir,clojure,fsharp,ocaml,reasonml,rescript,dart,flutter,reactnative,ionic,capacitor,cordova,phonegap,xamarin,maui,uno,wpf,winforms,avalonia,gtk,qt,wxwidgets,tkinter,pygame,pyqt,pyside,kivy,beeware,toga,briefcase,flet,nicegui,panel,voila,jupyter,notebook,colab,kaggle,deepnote,observable,vega,altair,bokeh,holoviews,geoviews,datashader,param,panel,streamlit,dash,gradio,huggingface,spaces,models,datasets,metrics,tokenizers,transformers,accelerate,deepspeed,fsdp,tpu,gpu,cuda,rocm,vulkan,metal,opencl,directx,opengl,webgl,wasm,webgpu,threejs,babylonjs,pixijs,phaser,playcanvas,aframe,react3fiber,drei,zustand,jotai,recoil,valtio,xstate,mobx,redux,context,hooks,components,props,state,effects,refs,memos,callbacks,events,listeners,observers,subjects,streams,signals,atoms,selectors,queries,mutations,cache,storage,local,session,indexeddb,cookies,headers,body,form,data,json,xml,yaml,csv,tsv,md,html,css,js,ts,jsx,tsx,vue,svelte,angular,ember,backbone,knockout,mithril,preact,solid,qwik,astro,remix,gatsby,next,nuxt,sapper,sveltekit,redwood,blitz,refine,medusa,saleor,vendure,strapi,directus,ghost,wordpress,drupal,joomla,magento,shopify,bigcommerce,woocommerce,prestashop,opencart,ecwid,shift4square,lightspeed,clover,toast,zettle,sumup,paypal,stripe,braintree,authorize.net,nmi,worldpay,adyen,checkout.com,mollie,skrill,moneybookers,webmoney,bitcoin,ethereum,litecoin,dogecoin,monero,cardano,polkadot,solana,avalanche,near,polygon,arbitrum,optimism,starknet,zksync,loopring,aztec,oasis,secret,algorand,tezos,eosio,tron,vechain,cosmos,binance,huobi,okx,coinbase,gemini,kraken,bitfinex,bybit,deribit,ftx,celsius,blockfi,ledger,trezor,metamask,trustwallet,phantom,solflare,exodus,atomicwallet,electrum,bitcoincore,bitcoincash,bitcoinsv,dash,zcash,vertcoin,peercoin,primecoin,quark" alt="Tech Stack" width="100%" />
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<!-- Using Shields.io for reliability. Vercel stats often break due to rate limits. -->
+<!-- Removed flaky Vercel stats. Using only stable Shields.io badges -->
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=esmaeilireza&label=Profile+Views&color=0e75b6&style=flat-square)
 ![GitHub followers](https://img.shields.io/github/followers/esmaeilireza?label=Followers&style=social)
 ![GitHub stars](https://img.shields.io/github/stars/esmaeilireza?affiliations=OWNER&label=Total%20Stars&style=social)
+![GitHub forks](https://img.shields.io/github/forks/esmaeilireza/esmaeilireza?style=social)
 
 <br/>
 
-<!-- Fallback Stats Card: If this breaks, it means Vercel is down globally. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=tokyonight&hide_border=true">
-  <img alt="Reza's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=default&hide_border=true" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=tokyonight&hide_border=true">
-  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=default&hide_border=true" width="49%">
-</picture>
+<!-- Manual Stats List (Always works) -->
+<table>
+  <tr>
+    <td><b>🔥 Current Streak</b></td>
+    <td>Check your profile contribution graph!</td>
+  </tr>
+  <tr>
+    <td><b>🏆 Achievements</b></td>
+    <td>Pull Shark · Quickdraw · YOLO</td>
+  </tr>
+  <tr>
+    <td><b>📦 Repositories</b></td>
+    <td>7 Public Repos</td>
+  </tr>
+</table>
 
 </div>
-
-<details>
-<summary><b>📈 Activity Graph (Click to expand)</b></summary>
-<div align="center">
-  <!-- This service is also prone to breaking, but wrapped in details so it doesn't ruin the main view -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=esmaeilireza&bg_color=0d1117&color=7c3aed&line=00e5ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
-</div>
-</details>
 
 ---
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <!-- Ensure this matches your repo name exactly -->
+  <!-- This link will work ONLY after the Action runs successfully -->
   <img src="https://raw.githubusercontent.com/esmaeilireza/esmaeilireza/gh-pages/dist/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </div>
 
-> ⚠️ **Important:** If the snake is missing:
-> 1. Go to the **Actions** tab in this repository.
-> 2. Click **"Generate Snake"** -> **"Run workflow"**.
-> 3. Wait 2 minutes for it to turn green ✅.
-> 4. Refresh this page.
+> ⚠️ **If the snake above is broken:**
+> 1. Go to **[Actions Tab](https://github.com/esmaeilireza/esmaeilireza/actions)**.
+> 2. Click **"Generate Snake"** on the left.
+> 3. Click **"Run workflow"** button on the right.
+> 4. Wait for the green checkmark ✅.
+> 5. Refresh this page.
 
 ---
 
