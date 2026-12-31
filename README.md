@@ -83,22 +83,22 @@ Currently I am working on:
 
 ## 🛠️ Tech Stack
 
-<!-- Using Skillicons which are very reliable -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,js,html,css,react,nextjs,tailwind,docker,git,github,linux,bash,powershell,vscode,pycharm,arduino,raspberrypi,sqlite,postgres,mongodb,fastapi,flask,nodejs,express,graphql,redis,kafka,rabbitmq,nginx,jenkins,terraform,ansible,kubernetes,aws,gcp,azure,firebase,vercel,netlify,heroku,figma,photoshop,illustrator,blender,unity,unreal,godot,opencv,pytorch,tensorflow,scikitlearn,pandas,numpy,matplotlib,seaborn,plotly,dash,streamlit,gradio,huggingface,langchain,llamaindex,openai,anthropic,googleai,mistral,ollama,localai,qwen,codellama,phi,gemma,deepseek,yolo,mediapipe,opencv,snap7,modbus,plc,scada,hmi,bms,iot,iiot,industry4,automation,control,electrical,electronics,mechanical,robotics,embedded,fpga,vhdl,verilog,assembly,c,cpp,rust,go,java,kotlin,swift,objectivec,cs,vb,php,ruby,perl,lua,scala,haskell,erlang,elixir,clojure,fsharp,ocaml,reasonml,rescript,dart,flutter,reactnative,ionic,capacitor,cordova,phonegap,xamarin,maui,uno,wpf,winforms,avalonia,gtk,qt,wxwidgets,tkinter,pygame,pyqt,pyside,kivy,beeware,toga,briefcase,flet,nicegui,panel,voila,jupyter,notebook,colab,kaggle,deepnote,observable,vega,altair,bokeh,holoviews,geoviews,datashader,param,panel,streamlit,dash,gradio,huggingface,spaces,models,datasets,metrics,tokenizers,transformers,accelerate,deepspeed,fsdp,tpu,gpu,cuda,rocm,vulkan,metal,opencl,directx,opengl,webgl,wasm,webgpu,threejs,babylonjs,pixijs,phaser,playcanvas,aframe,react3fiber,drei,zustand,jotai,recoil,valtio,xstate,mobx,redux,context,hooks,components,props,state,effects,refs,memos,callbacks,events,listeners,observers,subjects,streams,signals,atoms,selectors,queries,mutations,cache,storage,local,session,indexeddb,cookies,headers,body,form,data,json,xml,yaml,csv,tsv,md,html,css,js,ts,jsx,tsx,vue,svelte,angular,ember,backbone,knockout,mithril,preact,solid,qwik,astro,remix,gatsby,next,nuxt,sapper,sveltekit,redwood,blitz,refine,medusa,saleor,vendure,strapi,directus,ghost,wordpress,drupal,joomla,magento,shopify,bigcommerce,woocommerce,prestashop,opencart,ecwid,shift4square,lightspeed,clover,toast,zettle,sumup,paypal,stripe,braintree,authorize.net,nmi,worldpay,adyen,checkout.com,mollie,skrill,moneybookers,webmoney,bitcoin,ethereum,litecoin,dogecoin,monero,cardano,polkadot,solana,avalanche,near,polygon,arbitrum,optimism,starknet,zksync,loopring,aztec,oasis,secret,algorand,tezos,eosio,tron,vechain,cosmos,binance,huobi,okx,coinbase,gemini,kraken,bitfinex,bybit,deribit,ftx,celsius,blockfi,ledger,trezor,metamask,trustwallet,phantom,solflare,exodus,atomicwallet,electrum,bitcoincore,bitcoincash,bitcoinsv,dash,zcash,vertcoin,peercoin,primecoin,quark" alt="Tech Stack" width="100%" />
+  <!-- Only relevant skills based on your resume -->
+  <img src="https://skillicons.dev/icons?i=python,typescript,js,html,css,react,nextjs,tailwind,docker,git,github,linux,bash,powershell,vscode,pycharm,arduino,raspberrypi,sqlite,postgres,fastapi,flask,nodejs,opencv,pytorch,tensorflow,pandas,numpy,matplotlib,streamlit,qwen,ollama,yolo,mediapipe,snap7,modbus,plc,scada,hmi,bms,iot,iiot,automation,control,electrical,electronics,c,cpp" alt="Tech Stack" />
 </div>
 
----
+### 🏭 Industrial & Automation
+`Siemens S7 PLC` · `Snap7` · `Modbus TCP` · `BMS` · `HMI/SCADA` · `Sensors & Actuators` · `Electrical Panels` · `Arduino`
 
-## 📊 GitHub Analytics
+### 📊 Data & Backend
+`Python` · `SQL` · `FastAPI` · `Power BI` · `Pandas` · `NumPy` · `Data Pipelines` · `Fault Analysis`
 
-<!-- Removed flaky Vercel stats. Using only stable Shields.io badges -->
-<div align="center">
+### 🧠 AI & Vision
+`YOLO (v8/v11)` · `OpenCV` · `MediaPipe` · `Qwen2.5-Coder` · `Ollama` · `Local LLMs` · `Prompt Engineering`
 
-![Profile Views](https://komarev.com/ghpvc/?username=esmaeilireza&label=Profile+Views&color=0e75b6&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/esmaeilireza?label=Followers&style=social)
-![GitHub stars](https://img.shields.io/github/stars/esmaeilireza?affiliations=OWNER&label=Total%20Stars&style=social)
-![GitHub forks](https://img.shields.io/github/forks/esmaeilireza/esmaeilireza?style=social)
+### 🖥️ Frontend & Tools
+`TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PySide6 / Qt` · `Git` · `GitHub Actions` · `Docker` · `VS Code`
 
 <br/>
 
