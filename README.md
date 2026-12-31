@@ -93,39 +93,63 @@ Currently I am working on:
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![Reza's GitHub stats](https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/esmaeilireza/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/esmaeilireza/github-readme-stats)
+<!-- Profile Views (Always works) -->
+![Profile Views](https://komarev.com/ghpvc/?username=esmaeilireza&label=Profile+Views&color=0e75b6&style=flat)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=esmaeilireza&theme=tokyonight&hide_border=true&border_radius=10)](https://git.io/streak-stats)
+<br/>
 
-[![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=esmaeilireza&theme=darkhub&no-frame=true&margin-w=8&margin-h=8)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- Stats Cards (May take time to load if rate-limited) -->
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="Reza's GitHub stats" width="100%" />
+    </td>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Langs" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=esmaeilireza&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" width="80%" />
+
+<br/><br/>
+
+<!-- Trophies -->
+<img src="https://github-profile-trophy.vercel.app/?username=esmaeilireza&theme=darkhub&no-frame=true&margin-w=8&margin-h=8" alt="GitHub Trophy" width="80%" />
 
 </div>
 
 <details>
-<summary><b>Activity graph</b></summary>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=esmaeilireza&bg_color=0d1117&color=7c3aed&line=00e5ff&point=ffffff&area=true&hide_border=true)
-
+<summary><b>📈 Activity Graph (Click to expand)</b></summary>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=esmaeilireza&bg_color=0d1117&color=7c3aed&line=00e5ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+</div>
 </details>
 
 ---
 
 ## 🐍 Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/esmaeilireza/esmaeilireza/gh-pages/dist/github-contribution-grid-snake.svg)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/esmaeilireza/esmaeilireza/gh-pages/dist/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+</div>
 
-> If the snake does not appear yet, run the `Generate Snake` GitHub Action once and wait a few minutes.
+> ⚠️ **Note:** If the snake does not appear yet, go to the **Actions** tab in this repository, run the `Generate Snake` workflow manually, and wait 2 minutes.
 
 ---
 
 ## 🔭 Currently Exploring
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops)
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops" alt="Exploring" />
+</div>
 
 ---
 
@@ -144,7 +168,5 @@ I am interested in roles and collaborations around **Industrial DataOps**, **SCA
 ---
 
 <div align="center">
-
-**Last updated:** December 2026
-
+  <sub>Last updated: December 2026</sub>
 </div>
