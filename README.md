@@ -176,7 +176,12 @@ flowchart LR
 ## 🔭 Currently Exploring
 
 <div align="center">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=7CFFCB&center=true&vCenter=true&width=680&lines=SCADA+%2F+HMI+Engineering;PLC+Diagnostics+%26+Snap7;DataOps+Quality+Gates;Local+LLM+for+Industrial+Ops)" alt="Exploring" />
+
+![SCADA / HMI Engineering](https://img.shields.io/badge/SCADA_%2F_HMI_Engineering-0D47A1?style=for-the-badge)
+![PLC Diagnostics & Snap7](https://img.shields.io/badge/PLC_Diagnostics_%26_Snap7-009999?style=for-the-badge)
+![DataOps Quality Gates](https://img.shields.io/badge/DataOps_Quality_Gates-2E7D32?style=for-the-badge)
+![Local LLM for Industrial Ops](https://img.shields.io/badge/Local_LLM_for_Industrial_Ops-6A1B9A?style=for-the-badge)
+
 </div>
 
 ---
