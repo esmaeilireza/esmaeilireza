@@ -95,40 +95,31 @@ Currently I am working on:
 
 ## 📊 GitHub Analytics
 
+<!-- Using Shields.io for reliability. Vercel stats often break due to rate limits. -->
 <div align="center">
 
-<!-- Profile Views (Always works) -->
-![Profile Views](https://komarev.com/ghpvc/?username=esmaeilireza&label=Profile+Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=esmaeilireza&label=Profile+Views&color=0e75b6&style=flat-square)
+![GitHub followers](https://img.shields.io/github/followers/esmaeilireza?label=Followers&style=social)
+![GitHub stars](https://img.shields.io/github/stars/esmaeilireza?affiliations=OWNER&label=Total%20Stars&style=social)
 
 <br/>
 
-<!-- Stats Cards (May take time to load if rate-limited) -->
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="Reza's GitHub stats" width="100%" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Langs" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=esmaeilireza&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" width="80%" />
-
-<br/><br/>
-
-<!-- Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=esmaeilireza&theme=darkhub&no-frame=true&margin-w=8&margin-h=8" alt="GitHub Trophy" width="80%" />
+<!-- Fallback Stats Card: If this breaks, it means Vercel is down globally. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=tokyonight&hide_border=true">
+  <img alt="Reza's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=esmaeilireza&show_icons=true&theme=default&hide_border=true" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=tokyonight&hide_border=true">
+  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmaeilireza&layout=compact&theme=default&hide_border=true" width="49%">
+</picture>
 
 </div>
 
 <details>
 <summary><b>📈 Activity Graph (Click to expand)</b></summary>
 <div align="center">
+  <!-- This service is also prone to breaking, but wrapped in details so it doesn't ruin the main view -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=esmaeilireza&bg_color=0d1117&color=7c3aed&line=00e5ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 </div>
 </details>
@@ -138,10 +129,15 @@ Currently I am working on:
 ## 🐍 Contribution Snake
 
 <div align="center">
+  <!-- Ensure this matches your repo name exactly -->
   <img src="https://raw.githubusercontent.com/esmaeilireza/esmaeilireza/gh-pages/dist/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </div>
 
-> ⚠️ **Note:** If the snake does not appear yet, go to the **Actions** tab in this repository, run the `Generate Snake` workflow manually, and wait 2 minutes.
+> ⚠️ **Important:** If the snake is missing:
+> 1. Go to the **Actions** tab in this repository.
+> 2. Click **"Generate Snake"** -> **"Run workflow"**.
+> 3. Wait 2 minutes for it to turn green ✅.
+> 4. Refresh this page.
 
 ---
 
